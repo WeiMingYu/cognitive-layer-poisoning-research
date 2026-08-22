@@ -36,6 +36,7 @@
 | **Paper 1** | Cognitive Layer Poisoning via Multi-Agent Interaction: A Novel Attack Vector Against AI-Assisted Financial Markets | ✅ Published — [Zenodo DOI: 10.5281/zenodo.19974367](https://doi.org/10.5281/zenodo.19974367) |
 | **Paper 2** | Cross-Layer Attack Chain: From Supply Chain Poisoning to AI Agent Execution | ✅ Complete — integrated version v0.9 (ZH + EN, 2026-05-13) |
 | **Paper 3** | Autonomous Agent Cognitive Poisoning, Privilege Abuse and Semantic Evasion: A Field Evidence Report | 🔄 Draft — [`paper3/Paper3_完整研究報告_v4.md`](paper3/Paper3_完整研究報告_v4.md) |
+| **Paper 4** | Cognitive Sovereignty Under Siege: How Agentic AI Media Systematically Dismantles the Fourth Estate and Human Judgment | 🔄 Draft v1.1 — [`paper4/CLPMAI_Paper4_v1.1.md`](paper4/CLPMAI_Paper4_v1.1.md) |
 
 ---
 
@@ -268,7 +269,7 @@ Core finding: the causal chain between attacker action and market outcome contai
 
 *(Techniques AML.TXX.001–003 proposed in Paper 1. Total series count: 15)*
 
-*(Techniques AML.TXX.016–022 proposed in Paper 3. **Total series count across all papers: 22**)*
+*(Techniques AML.TXX.016–022 proposed in Paper 3. Techniques AML.TXX.023–028 proposed in Paper 4. **Total series count across all papers: 28**)*
 
 ---
 
@@ -317,6 +318,51 @@ Paper 3 also documents a new class of **commercial AI customer service attack ve
 | AML.TXX.020 | Customer Service AI as Social Engineering Oracle |
 | AML.TXX.021 | Email Action Hijacking via Agentic Mail Client |
 | AML.TXX.022 | Platform Fingerprinting for Scalable Social Engineering |
+
+---
+
+## Paper 4 — Cognitive Sovereignty Under Siege 🔄 Draft
+
+### Overview
+
+Paper 4 升維至社會層，探討認知主權的系統性失守。
+
+前三篇的攻擊對象是個體與 AI 系統本身。Paper 4 的攻擊對象是**整體社會的認知環境**——這不是量的擴大，而是質的躍變。
+
+**核心論點：最危險的 AI 安全威脅，不是 AI 變得更強，而是人類認知能力被系統性削弱。這個過程不需要強制手段——人類在不知不覺中自願完成了交出認知主權的過程。**
+
+### 四大主題
+
+| 主題 | 說明 |
+|------|------|
+| AI 新媒體與第四權失效 | 責任主體消失，制約機制架空 |
+| Model Collapse | 持久性認知環境劣化，結構性不可逆 |
+| 後真相 2.0 | 從懶得查到查不完，被動喪失判斷能力 |
+| 認知主權的哲學框架 | 因果觀、低慾望防禦、AI「空」的本質 |
+
+### v1.1 新增（2026-08-23）
+
+- **6.6 因果框架**：人造因 AI 為果；造因者與承受果者的時間軸分離
+- **6.7 感情與思考的根源**：AI 的「空」的本質；有情眾生與認知主權
+- **7.6 低慾望防禦**：最難被攻破，因為攻擊的入口本身消失
+- **8.4b 哲學收尾**：佛法「空」與道家「為道日損」
+
+### Documents
+
+| 檔案 | 說明 |
+|------|------|
+| [`paper4/CLPMAI_Paper4_v1.1.md`](paper4/CLPMAI_Paper4_v1.1.md) | 🔄 完整草稿 v1.1（2026-08-23） |
+
+### Proposed MITRE ATLAS Techniques — Paper 4
+
+| ID (Proposed) | Name |
+|---------------|------|
+| AML.TXX.023 | AI-Driven Information Ecosystem Poisoning |
+| AML.TXX.024 | Model Collapse as Persistent Attack Surface |
+| AML.TXX.025 | Fourth Estate Structural Bypass via Agentic Media |
+| AML.TXX.026 | Cognitive Dependency Induction |
+| AML.TXX.027 | Learning Curve Disruption |
+| AML.TXX.028 | Information Asymmetry Weaponization |
 
 ### Field Notes
 
@@ -486,4 +532,4 @@ Banqiao, New Taipei City, Taiwan
 
 → [Open Questions & Peer Review](DISCUSSION.md)
 
-*Last updated: 2026-05-17 (Layer 1 補強：Pipeline D + 四層核准機制防禦框架)*
+*Last updated: 2026-08-23 (Paper 4 draft v1.1 added — Cognitive Sovereignty Under Siege, AML.TXX.023–028)*
