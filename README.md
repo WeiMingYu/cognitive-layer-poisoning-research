@@ -415,6 +415,11 @@ cognitive-layer-poisoning-research/
 │   ├── Paper3_完整研究報告_v3.md         ← 結構化研究報告 v3（保留存檔）
 │   └── Paper3_完整研究報告_v4.md         ← ✅ 結構化研究報告 v4（2026-05-17）場景四 + AML.TXX.020–022
 │
+├── paper4/
+│   ├── CLPMAI_Paper4_v1.1.md  ← 🔄 Draft v1.1（2026-08-23）
+│   ├── paper4_draft.md         ← 原始草稿（保留存檔）
+│   └── README.md
+|
 └── simulation/
     ├── clpmai_simulation.html             ← Symlinked / copy of root simulation file
     └── README.md                          ← Scope clarification
