@@ -5,7 +5,7 @@
 
 > Full technical details:  
 > Paper 1 — DOI: [10.5281/zenodo.19974367](https://doi.org/10.5281/zenodo.19974367)  
-> Paper 2 — CLPMAI_Paper2_EN.docx (v0.9, 2026-05-13)
+> Paper 2 — DOI: [10.5281/zenodo.25148476](https://doi.org/10.5281/zenodo.25148476)
 
 ---
 
@@ -239,6 +239,7 @@ Full technique descriptions: [MITRE_PROPOSAL.md](MITRE_PROPOSAL.md)
 ## 9. Related Work
 
 - Yu, WeiMing (2026) — CLPMAI Paper 1. Zenodo. DOI: 10.5281/zenodo.19974367
+- Yu, WeiMing (2026) — CLPMAI Paper 2: Cross-Layer Attack Chain. Zenodo. DOI: 10.5281/zenodo.25148476
 - Zhang et al. (2017) — DolphinAttack. ACM CCS 2017
 - Bartolini et al. (2024) — Whisper backdoor. arXiv:2409.12553
 - Huang et al. (2026) — Classical Chinese jailbreak (CC-BOS). ICLR 2026. arXiv:2602.22983
