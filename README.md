@@ -34,7 +34,7 @@
 | Paper | Title | Status |
 | --- | --- | --- |
 | **Paper 1** | Cognitive Layer Poisoning via Multi-Agent Interaction: A Novel Attack Vector Against AI-Assisted Financial Markets | ✅ Published — [Zenodo DOI: 10.5281/zenodo.19974367](https://doi.org/10.5281/zenodo.19974367) |
-| **Paper 2** | Cross-Layer Attack Chain: From Supply Chain Poisoning to AI Agent Execution | ✅ Complete — integrated version v0.9 (ZH + EN, 2026-05-13) |
+| **Paper 2** | Cross-Layer Attack Chain: From Supply Chain Poisoning to AI Agent Execution | ✅ Published — [Complete — integrated version v0.9 (ZH + EN, 2026-05-13)](https://zenodo.org/records/25148476) |
 | **Paper 3** | Autonomous Agent Cognitive Poisoning, Privilege Abuse and Semantic Evasion: A Field Evidence Report | 🔄 Draft — [`paper3/Paper3_完整研究報告_v4.md`](paper3/Paper3_完整研究報告_v4.md) |
 | **Paper 4** | Cognitive Sovereignty Under Siege: How Agentic AI Media Systematically Dismantles the Fourth Estate and Human Judgment | 🔄 Draft v1.1 — [`paper4/CLPMAI_Paper4_v1.1.md`](paper4/CLPMAI_Paper4_v1.1.md) |
 
